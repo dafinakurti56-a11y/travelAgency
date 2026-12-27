@@ -8,7 +8,7 @@ NextStop Travel is a WEB1 group project for travelers exploring Albania and the 
 | --- | --- |
 | [Home](home.html) | View the rotating travel photos, read traveler reviews, expand FAQ answers, and start a quote request. |
 | [About Us](aboutus.html) | Read the agency's story and learn how it approaches small-group travel and local tourism. |
-| [Destinations](destinations.html) | Filter destinations by coast, mountains, or city and see how many places they have saved. |
+| [Destinations](destinations.html) | Filter by coast, mountains, or city, view saved places, and compare all six destinations in a table. |
 | [Ksamil](ksamil.html), [Ulqin](ulqin.html), [Theth](theth.html), [Rugovë](rugove.html), [Prizren](prizren.html), and [Tetovë](tetove.html) | Explore local highlights, enlarge photos, and save or remove a destination. |
 | [Contact Us](contact.html) | Find contact details and check a quote request with travel dates and group size. |
 
@@ -32,7 +32,7 @@ The catalog and individual pages share favorites through `localStorage`. For exa
 
 **Request a Quote** on Home and Destinations links directly to the [quote form](contact.html#quote). Visitors enter their name, email, destination, departure date, and number of travelers. Phone and message are optional.
 
-[contact.js](js/contact.js) sets the earliest departure date to today and checks that the group size is a whole number of at least one. When visitors select **Check request**, errors appear beside the relevant fields and their entries stay in place. A valid request clears the form and displays a confirmation. **The demo does not send requests or make bookings.**
+[contact.js](js/contact.js) sets the earliest departure date to today and checks that the group size is a whole number of at least one. When visitors select **Send request**, errors appear beside the relevant fields and their entries stay in place. A valid request clears the form and displays a confirmation. **The demo does not send requests or make bookings.**
 
 ### React recreation
 
@@ -47,6 +47,10 @@ We recreated Contact Us as a [separate React project](react-demo/README.md) usin
 | Arijeta Braha | [@Arijeta1](https://github.com/Arijeta1) | Home page, JavaScript interactions, and jQuery FAQ |
 | Arjeta Hajra | [@arjetahajra-source](https://github.com/arjetahajra-source) | About Us page, story toggle, and styling |
 | Aurora Ahmeti | [@auroraahmet1](https://github.com/auroraahmet1) | Destination detail pages and photo zoom |
+
+## Browser testing
+
+See the [Chrome and Edge test results](docs/browser-tests.md) for screen sizes, interactions, and test limitations.
 
 ## Run the project
 
