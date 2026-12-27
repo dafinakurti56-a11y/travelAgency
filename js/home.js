@@ -71,9 +71,9 @@ function shfaqReviews() {
 
     reviewsContainer.textContent = "";
 
-    for (let i = 0; i < numriReviews; i++) {
+   let reviewsToShow = reviews.slice(0, numriReviews);
 
-        let review = reviews[i];
+let kartelat = reviewsToShow.map(function(review) {
 
         let figure = document.createElement("figure");
         figure.className = "home-review";
@@ -101,8 +101,12 @@ function shfaqReviews() {
         figure.appendChild(comment);
         figure.appendChild(caption);
 
-        reviewsContainer.appendChild(figure);
-    }
+       return figure;
+    });
+
+    kartelat.forEach(function(kartela) {
+        reviewsContainer.appendChild(kartela);
+    });
 }
 
 shfaqReviews();
