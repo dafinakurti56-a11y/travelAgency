@@ -232,6 +232,11 @@ main h1 em {
   text-underline-offset: 3px;
 }
 
+.destination-comparison a:hover {
+  color: #9b4663;
+  text-decoration: underline 2px;
+}
+
 .destination-comparison:focus-visible,
 .destination-comparison a:focus-visible {
   outline: 2px solid #2d3748;

@@ -5,14 +5,13 @@
 | Path | Purpose |
 | --- | --- |
 | Root `.html` files | Main-site pages. Use one file per page. |
-| `assets/css/` | Shared styles and page-specific styles where needed. |
-| `assets/js/` | Browser interactions and shared destination logic. |
-| `assets/js/data/` | Shared curated destination data. |
-| `assets/images/` | Optimized images used by the site. |
-| `assets/vendor/` | Third-party browser libraries if bundled locally. |
+| `css/style.css` and `css/pages/` | Shared styles and page styles. Contact Us loads `css/pages/contact.css`. |
+| `js/` | Page scripts and shared favorites logic in `destination-favorites.js`. |
+| `assets/js/zoom.js` | Photo dialog controls shared by the six destination pages. |
+| `All Images/` | Site photos and other images. Preserve the space and capitalization in paths. |
 | `react-demo/` | Separate React recreation of one main-site page. |
 
-Create folders as files need them. Use lowercase kebab-case filenames, descriptive identifiers, and relative asset links. Keep styles and scripts in their own files. Run the main site with a local static server for browser testing.
+Home loads jQuery from `code.jquery.com` before `js/home.js`. Check that the FAQ works with the CDN available. Use lowercase kebab-case for new filenames, descriptive identifiers, and relative asset links. Keep styles and scripts in their own files. Run the main site with a local static server for browser testing.
 
 ## Implementation
 

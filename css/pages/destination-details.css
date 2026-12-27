@@ -272,7 +272,7 @@ main :focus-visible {
   outline-offset: 4px;
 }
 
-.back:hover, .more:hover, .place:hover strong {
+.back:hover, .more:hover, .place:hover strong, .place a:hover span {
   color: var(--rose);
   text-decoration: underline;
 }
