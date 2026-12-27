@@ -19,17 +19,9 @@ function validationError(field) {
         case "email":
             return field.validity.valid ? "" : "Enter a valid email address.";
         case "phone":
-            if (value === "") {
-            return "";
-            }
-            if (isNaN(value)) {
-            return "Please enter only numbers.";
-           }
-            if (value.length < 7 || value.length > 15) {
-            return "Enter a phone number with 7 to 15 digits.";
-            }
-
-    return "";
+            return field.value === "" || /^\+?[0-9]{7,15}$/.test(field.value)
+                ? ""
+                : "Enter 7 to 15 digits without spaces. A leading + is allowed.";
         case "destination":
             return value ? "" : "Choose a destination.";
         case "departure":
