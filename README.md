@@ -48,6 +48,11 @@ We recreated Contact Us as a [separate React project](react-demo/README.md) usin
 | Arjeta Hajra | [@arjetahajra-source](https://github.com/arjetahajra-source) | About Us page, story toggle, and styling |
 | Aurora Ahmeti | [@auroraahmet1](https://github.com/auroraahmet1) | Destination detail pages and photo zoom |
 
+## Project tracking
+
+- [TravelAgency WEB1 project board](https://github.com/users/Arijeta1/projects/3)
+- [Pull request history](https://github.com/dafinakurti56-a11y/travelAgency/pulls?q=is%3Apr) (open, merged, and closed)
+
 ## Browser testing
 
 See the [Chrome and Edge test results](docs/browser-tests.md) for screen sizes, interactions, and test limitations.
