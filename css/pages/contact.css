@@ -15,28 +15,6 @@ main a:hover { text-decoration: underline; }
 
 .navbar .btn-kerko-oferte { text-decoration: none; }
 
-@media (max-width: 60rem) {
-    .navbar {
-        height: auto;
-        padding: 10px 3%;
-        flex-wrap: wrap;
-        row-gap: 10px;
-    }
-
-    .nav-menu {
-        order: 1;
-        width: 100%;
-        justify-content: space-between;
-        gap: 4px;
-        margin: 0;
-    }
-
-    .nav-link { font-size: clamp(.72rem, 3vw, 1rem); }
-    .navbar .btn-kerko-oferte { font-size: .8rem; padding: 10px 12px; }
-    .logo { font-size: 1.5rem; }
-    #logo { font-size: .75rem; }
-}
-
 main {
     width: min(94%, 1200px);
     margin: auto;
@@ -128,10 +106,6 @@ form [aria-invalid="true"] { border-color: #a12239; }
         align-items: start;
     }
     input, select, textarea { font-size: .92rem; padding-inline: .75rem; }
-}
-
-@media (max-width: 22rem) {
-    .navbar .btn-kerko-oferte { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

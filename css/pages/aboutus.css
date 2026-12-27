@@ -7,10 +7,14 @@
   --ink: #102b34;
   --muted: #536b7d;
 }
-
+main, main * {
+  box-sizing: border-box;
+}
+/*
 * {
   box-sizing: border-box;
 }
+*/
 
 body {
   margin: 0;
