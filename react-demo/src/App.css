@@ -399,7 +399,8 @@ form.checked :invalid { border-color: #a12239; }
 }
 
 @media (max-width: 22rem) {
-    .navbar .btn-kerko-oferte { display: none; }
+    .navbar { justify-content: center; gap: 10px; }
+    .navbar .btn-kerko-oferte { padding-inline: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
